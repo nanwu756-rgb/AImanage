@@ -1,0 +1,2 @@
+# 统一用 LF，避免 Windows/Linux 间换行符噪音（Vercel 在 Linux 上构建）
+* text=auto eol=lf
